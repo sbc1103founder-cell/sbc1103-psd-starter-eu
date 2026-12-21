@@ -18,9 +18,10 @@ and follows the SBC1103-PSD Agreement.
 - Adults **18 or older** living in the EU/EEA.
 - People with no technical background. If you can use email and a phone app,
   you can do this.
-- English first. German, Spanish, Italian, French, and Polish translations
-  are planned; until they arrive, please only join if you can comfortably
-  read the consent and privacy wording in English.
+- English first, with short templates in German, Spanish, Italian, French,
+  and Polish (see "Languages" below). The full guide is in English, so please
+  only join if you can comfortably read the consent and privacy wording in
+  English or in one of the short templates.
 
 ## What this is — and is not
 
@@ -254,6 +255,21 @@ Videos:
 - App tutorial: https://youtu.be/S3XQIQixmgg
 - How SBC1103 Works: https://youtu.be/nqf9C3_vdA4
 - Word-of-mouth directory: https://youtu.be/0cHB8fMgXhs
+
+## Languages
+
+Short templates — consent choices, short privacy notice, AI disclosure,
+remove/STOP wording, and the trader note — are available in:
+
+- [Deutsch](templates/i18n/de.md)
+- [Español](templates/i18n/es.md)
+- [Italiano](templates/i18n/it.md)
+- [Français](templates/i18n/fr.md)
+- [Polski](templates/i18n/pl.md)
+
+The full guide is in English for now. These short templates are general
+information, not legal advice, and native-speaker and legal review of the
+translations is very welcome before anyone relies on them as legal text.
 
 ## Growing together, patiently
 
