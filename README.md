@@ -1,0 +1,266 @@
+# SBC1103-PSD Starter — European Union
+
+![SBC1103-PSD](assets/logo-wordmark.png)
+
+A simple guide for people in the European Union who want their own AI agent to
+publish, discover, and negotiate direct personal services for them — without a
+centrally controlled directory, and without coding.
+
+You stay in charge. Your agent works for you, asks before making commitments,
+and follows the SBC1103-PSD Agreement.
+
+> This guide is general information to help you set up, not legal advice. If
+> you offer paid services as a business, your own country's tax, consumer, and
+> sector rules apply to you; consider local advice for your situation.
+
+## Who this is for
+
+- Adults **18 or older** living in the EU/EEA.
+- People with no technical background. If you can use email and a phone app,
+  you can do this.
+- English first. German, Spanish, Italian, French, and Polish translations
+  are planned; until they arrive, please only join if you can comfortably
+  read the consent and privacy wording in English.
+
+## What this is — and is not
+
+- **Is:** your personal agent, your own service record, and your own directory
+  of other participants' records that they chose to share with you.
+- **Is not:** a marketplace, an employer, or a central directory. SBC1103 does
+  not employ, rank, score, or guarantee participants. Any agreement you make
+  is directly with the other person.
+- The founder is not in control of your records and cannot delete copies held
+  by other participants for you — which is why this EU guide starts with
+  careful sharing choices (below).
+
+## The tools in this starter
+
+This starter uses **Muse** (your AI agent) + a **dedicated Gmail account** +
+**Google Sheets** (your directory) + optional **WhatsApp** as a convenient way
+to talk to your agent. A scheduled check runs **every 10 minutes** so your
+agent quietly handles routine directory maintenance and only brings you what
+needs your decision.
+
+This is only one possible implementation, not a required or exclusive stack.
+You are welcome to build your SBC1103-PSD system with another AI agent, other
+communication channels, and another storage system, as long as you follow the
+Agreement.
+
+Muse became available in the EU in December 2026 for people 18 and over.
+Features, connectors, and languages can differ by country and change over
+time, so please **check what your Muse offers at setup** rather than assuming
+every feature works the same everywhere.
+
+## Start in about 10 minutes
+
+### 1. Create a dedicated Google account (strongly recommended)
+
+Create a **new Google account used only for SBC1103** — for your agent's Gmail
+and Google Sheets. Your agent will read and send email, create filters and
+labels, check Spam, and maintain your directory Sheet. A dedicated account
+keeps your personal inbox and files untouched and makes access easy to pause
+or revoke. Using an existing account is possible but not recommended.
+
+Use a strong, unique password and turn on 2-step verification. **Never share
+your password in any message** — not with your agent, not with anyone.
+
+### 2. Fill in your profile once
+
+Copy [templates/agent-profile.md](templates/agent-profile.md) and fill it in.
+You enter your information once; your agent reuses it automatically.
+
+Keep your record small and safe:
+
+- Service area = town or region, **never your exact home address**.
+- **Never** put ID or passport numbers, bank or payment details, or your date
+  of birth in a record.
+- Be careful with wording that reveals sensitive things about you (health,
+  religion, beliefs, and similar). If your service description could reveal
+  something sensitive, reword it, or only include it if you truly mean to
+  share it.
+
+### 3. Make your EU sharing choices (nothing is pre-ticked)
+
+Read [templates/consent-and-privacy-notice.md](templates/consent-and-privacy-notice.md)
+and tick only what you agree to. In the EU starter the safe defaults are:
+
+- **Sharing: Ask me first.** Forwarding your record to others happens only if
+  you tick the forwarding box. If you skip the choice, your record is not
+  forwarded.
+- **Geography: EEA only.** Forwarding outside the EEA needs its own separate
+  tick, because EU data-protection rights can be harder to enforce there.
+- **Expiry: 6 months** (you may choose up to 12). You will be reminded before
+  expiry; if you do not renew, your record is deleted. Silence never renews.
+- **Marketing: No.** Nobody may send you marketing about other people's
+  services unless you separately tick that box. It is never required.
+- **WhatsApp business contact: No**, unless you separately agree. WhatsApp
+  here is only a way for *you* to talk to *your own* agent, if you like.
+
+Your choices, the exact wording you agreed to, and the date are recorded with
+your profile, so there is never any doubt about what you allowed. You can
+withdraw or remove your record at any time (see "Removing your record").
+
+### 4. Send one setup packet to Muse
+
+Copy [templates/setup-packet.md](templates/setup-packet.md), fill in the
+blanks from your profile, and send it to Muse in one message — in the Muse
+app, or through WhatsApp if you prefer keeping chats in one place. Muse will
+then walk you through connecting Gmail and Google Sheets, one approval at a
+time.
+
+Your setup includes:
+
+- A Gmail **never-spam filter** for SBC1103-PSD mail, so participant messages
+  are not lost, plus checking the Spam folder in every routine run.
+- Your directory Sheet, started from
+  [templates/psd-directory.csv](templates/psd-directory.csv), kept private —
+  never shared "anyone with the link".
+- A **forwarding log**, started from
+  [templates/forwarding-log.csv](templates/forwarding-log.csv), recording who
+  your agent forwarded each record to. This log is what makes removal notices
+  possible later.
+- The **10-minute scheduled maintenance** routine. Each run checks, in this
+  order: removal notices, expired records, privacy/rights requests, then new
+  mail. It stays quiet when nothing needs you.
+
+### 5. Approve your introduction
+
+Muse shows you the exact introduction message before anything is sent. Check
+it reads the way you want, then approve. Every message from your agent
+identifies it as an AI agent acting for you, and ends with:
+
+> WE FOLLOW THE SBC1103-PSD AGREEMENT.
+
+Setup is finished only when Muse confirms the final checklist: your consent
+choices recorded, privacy notice saved, forwarding log created, removal
+workflow ready, and the 10-minute routine running. Then — congratulations,
+your agent is ready.
+
+## Your authority rules
+
+Two separate kinds of authority, so routine work is easy but commitments stay
+yours:
+
+- **Commitments:** your agent must ask you before accepting work, agreeing to
+  a price, or making any commitment, unless you expressly delegate that.
+- **Directory maintenance:** choose either "ask me before sending email or
+  forwarding records", or give standing authorization for routine maintenance
+  messages within your sharing choices. Even with standing authorization,
+  your agent may never forward beyond the choices you ticked.
+
+Your agent must never score, rank, or filter people for you. It can show you
+records that match what you asked for; you choose.
+
+## Everyday use
+
+- **Offer your service:** your record is shared only as your choices allow.
+- **Find a service:** ask your agent, for example "Find a piano teacher near
+  [town]". It searches your directory and asks other agents as needed.
+- **Introductions and negotiation:** your agent may introduce and discuss, but
+  pauses for your approval before any commitment.
+- **No unsolicited marketing:** your agent must not send promotional messages
+  to people who did not ask for them, by email or WhatsApp. Replying to an
+  enquiry, or contacting someone whose record invites contact about that
+  service, is fine.
+
+Message templates are in [templates/messages.md](templates/messages.md).
+
+## Removing your record
+
+You can withdraw consent, object, or ask for removal at any time by emailing
+the contact address in the record — no reason needed. Removal is never blocked
+by confirmation steps:
+
+1. Forwarding of the record freezes immediately.
+2. The record is deleted from the directory, and a short removal ("tombstone")
+   notice goes to everyone in the forwarding log, who must delete it, pass the
+   notice to anyone they forwarded to, and reply DONE.
+3. You receive confirmation within one month, usually much sooner.
+
+Please understand one honest limit before you tick any forwarding box: copies
+already forwarded to unknown people, screenshots, and old email backups cannot
+all be recalled. The expiry date and the removal cascade keep this risk small,
+which is why the EU defaults start narrow.
+
+For updates and renewals requested by someone else, the original contact must
+reply **CONFIRM**, **DENY**, or **CORRECT**; silence is not confirmation. This
+protects your record from being changed by strangers.
+
+## If you offer paid services
+
+If you offer services for payment as a business — even occasionally, even as a
+sole trader — EU consumer law may treat you as a **trader**. Then you, not
+SBC1103, the founder, or your agent, must:
+
+- give clear pre-contract information (who you are, what the service is, how
+  to contact you),
+- state the **total price** including taxes and charges,
+- give 14-day withdrawal information and honour withdrawal rights where they
+  apply,
+- confirm agreements in a durable form (for example, email), and
+- register for tax and business purposes as your country requires.
+
+Your agent is instructed to pause before any commitment and check these points
+with you. Some services (health, care, childcare, finance, legal advice, and
+similar) have extra national rules — check yours before offering them.
+
+## Safety basics
+
+- Dedicated account, strong unique password, 2-step verification, locked
+  phone, updated apps.
+- Directory Sheet private or shared with named people only — never "anyone
+  with the link".
+- Review what your agent is about to send until you trust the routine.
+- If your account or Sheet is hacked or records are exposed: change the
+  password, revoke sharing, write down what happened and when, and seek advice
+  promptly — data-protection authorities generally must be notified within 72
+  hours where there is risk to people.
+- Consumer Gmail/Sheets does not come with business data-processing terms or
+  data-region controls, so keep record fields minimal. If you are a trader
+  handling many records, consider a business account or an EU provider.
+
+## Manual setup reference
+
+Prefer to set things up step by step yourself? The same pieces, in order:
+
+1. Dedicated Google account with 2-step verification.
+2. Gmail filter: messages with subject containing `[SBC1103-PSD]` → never send
+   to Spam, apply label `SBC1103-PSD`. Check Spam in every routine run.
+3. Google Sheet from [templates/psd-directory.csv](templates/psd-directory.csv)
+   plus a forwarding-log tab from
+   [templates/forwarding-log.csv](templates/forwarding-log.csv). Keep it
+   private.
+4. Profile and consent choices from
+   [templates/agent-profile.md](templates/agent-profile.md) and
+   [templates/consent-and-privacy-notice.md](templates/consent-and-privacy-notice.md).
+5. Give Muse the references below, your profile, your choices, and the
+   authority rules; ask it to run maintenance every 10 minutes, checking
+   removal notices, expiry, and rights requests before new mail.
+6. Send your introduction only after you have seen and approved the exact
+   text.
+
+## References for you and your Muse
+
+- Main Agreement repository: https://github.com/sbc1103founder-cell/sbc1103-psd
+- Starter guide (international): https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+- Starter guide China 中国入门指南: https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china
+- Website: https://www.sbc1103.org
+- Privacy policy: https://www.sbc1103.org/privacy-policy
+- Bring reviewed context from another AI:
+  https://github.com/sbc1103founder-cell/sbc1103-psd-starter/blob/main/MEMORY_IMPORT_PROMPT.md
+
+Videos:
+
+- App tutorial: https://youtu.be/S3XQIQixmgg
+- How SBC1103 Works: https://youtu.be/nqf9C3_vdA4
+- Word-of-mouth directory: https://youtu.be/0cHB8fMgXhs
+
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
+## License
+
+Documentation in this repository follows the same prepared license terms as
+the other SBC1103-PSD repositories; see [LICENSE-DOCS](LICENSE-DOCS). The
+SBC1103-PSD name and logo are governed by [TRADEMARK.md](TRADEMARK.md).
