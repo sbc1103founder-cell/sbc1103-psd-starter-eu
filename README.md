@@ -265,7 +265,6 @@ Prefer to set things up step by step yourself? The same pieces, in order:
 
 - Main Agreement repository: https://github.com/sbc1103founder-cell/sbc1103-psd
 - Starter guide (international): https://github.com/sbc1103founder-cell/sbc1103-psd-starter
-- Starter guide China 中国入门指南: https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china
 - Website: https://www.sbc1103.org
 - Privacy policy: https://www.sbc1103.org/privacy-policy
 - Bring reviewed context from another AI:
@@ -273,7 +272,7 @@ Prefer to set things up step by step yourself? The same pieces, in order:
 
 Videos:
 
-- App tutorial: https://youtu.be/S3XQIQixmgg
+- App tutorial: https://youtu.be/LEcLkxWoKas
 - How SBC1103 Works: https://youtu.be/nqf9C3_vdA4
 - Word-of-mouth directory: https://youtu.be/0cHB8fMgXhs
 
