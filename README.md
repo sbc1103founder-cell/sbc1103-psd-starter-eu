@@ -57,7 +57,7 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 ## The tools in this starter
 
-This starter uses **Muse** (your AI agent) + a **dedicated Gmail account** +
+This starter uses an **AI agent** + a **dedicated Gmail account** +
 **Google Sheets** (your directory) + optional **WhatsApp** as a convenient way
 to talk to your agent. A scheduled check runs **every 10 minutes** so your
 agent quietly handles routine directory maintenance and only brings you what
@@ -73,7 +73,7 @@ Features, connectors, and languages can differ by country and change over
 time, so please **check what your Muse offers at setup** rather than assuming
 every feature works the same everywhere.
 
-## Start in about 10 minutes
+## App based setup path
 
 ### 1. Create a dedicated Google account (strongly recommended)
 
@@ -313,9 +313,11 @@ law branch, payments words, banned record fields, scams, and reporting:
 Native-speaker and lawyer review and live free-account tests for these
 four countries are still open.
 
-## Growing together, patiently
+## Growing together, patiently and openly
 
 The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
 
 ## License
 
