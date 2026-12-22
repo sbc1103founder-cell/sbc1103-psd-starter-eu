@@ -271,6 +271,27 @@ The full guide is in English for now. These short templates are general
 information, not legal advice, and native-speaker and legal review of the
 translations is very welcome before anyone relies on them as legal text.
 
+## Country annexes: Switzerland, Norway, Iceland, Liechtenstein
+
+Short English annexes for the four non-EU countries covered with this
+starter. Norway, Iceland, and Liechtenstein are in the EEA, so GDPR and the
+EU defaults above carry over; Switzerland follows Swiss data-protection law
+(nDSG) instead. Each annex keeps the same defaults and explains its own
+law branch, payments words, banned record fields, scams, and reporting:
+
+- [Switzerland](SWITZERLAND.md) — Swiss nDSG, Switzerland-only forwarding
+  default plus EEA as a named adequate tick; DE/FR/IT short templates
+  reusable.
+- [Norway](NORWAY.md) — EEA/GDPR, BankID never-approve warning, Bokmål
+  summary planned with native review.
+- [Iceland](ICELAND.md) — EEA/GDPR, setup in plain English (Icelandic not
+  in Muse yet), native Icelandic summary planned.
+- [Liechtenstein](LIECHTENSTEIN.md) — EEA/GDPR, German template reusable
+  with Liechtenstein authorities/payments/law, TWINT does not work locally.
+
+Native-speaker and lawyer review and live free-account tests for these
+four countries are still open.
+
 ## Growing together, patiently
 
 The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
