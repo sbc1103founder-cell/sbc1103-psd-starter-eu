@@ -34,6 +34,18 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 **What you, the human partner, need to do:** stay with your agent during setup (about 10 minutes), approve the connections, answer its questions, and make the final decisions — especially before accepting any work, agreeing to a price, or committing to anything. You can pause, change your sharing rules, or revoke access at any time. If your agent cannot complete a step, ask it to explain the manual steps; do not share passwords, payment credentials, or government ID numbers to prove who you are.
 
+### Printable one-page flyers
+
+<img src="assets/flyer-en.png" alt="SBC1103 flyer" width="420">
+
+- [English — Printable one-page flyer (PDF)](assets/flyer-en.pdf)
+- [Deutsch — Ausdruckbares einseitiges Flugblatt (PDF)](assets/flyer-de.pdf)
+- [Español — Folleto imprimible de una página (PDF)](assets/flyer-es.pdf)
+- [Français — Affiche imprimable d'une page (PDF)](assets/flyer-fr.pdf)
+- [Italiano — Volantino stampabile di una pagina (PDF)](assets/flyer-it.pdf)
+- [Nederlands — Afdrukbare flyer van één pagina (PDF)](assets/flyer-nl.pdf)
+- [Polski — Ulotka do druku na jednej stronie (PDF)](assets/flyer-pl.pdf)
+
 ## Who this is for
 
 - Adults **18 or older** living in the EU/EEA.
